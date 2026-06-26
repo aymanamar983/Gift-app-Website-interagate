@@ -1,0 +1,4225 @@
+fileFormatVersion: 2
+guid: bff4d768c22bbd9469f85f9bc3e767cb
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7806909294946173635
+    second: Pre-comp 3_00222_0
+  - first:
+      213: -5812369081479226962
+    second: Pre-comp 3_00222_1
+  - first:
+      213: 2021743445230369045
+    second: Pre-comp 3_00222_2
+  - first:
+      213: 2499601946009609226
+    second: Pre-comp 3_00222_3
+  - first:
+      213: 8522878951217366609
+    second: Pre-comp 3_00222_4
+  - first:
+      213: 5393950787613366405
+    second: Pre-comp 3_00222_5
+  - first:
+      213: 5550431339732595629
+    second: Pre-comp 3_00222_6
+  - first:
+      213: 1232723291293476469
+    second: Pre-comp 3_00222_7
+  - first:
+      213: -3318726633865130352
+    second: Pre-comp 3_00222_8
+  - first:
+      213: 6623887236066166452
+    second: Pre-comp 3_00222_9
+  - first:
+      213: -4623896451983985600
+    second: Pre-comp 3_00222_10
+  - first:
+      213: -900630862523973511
+    second: Pre-comp 3_00222_11
+  - first:
+      213: 1599527123336599593
+    second: Pre-comp 3_00222_12
+  - first:
+      213: 7166444366965673279
+    second: Pre-comp 3_00222_13
+  - first:
+      213: 2556352405911488064
+    second: Pre-comp 3_00222_14
+  - first:
+      213: 255059721715410675
+    second: Pre-comp 3_00222_15
+  - first:
+      213: 2910751126520875959
+    second: Pre-comp 3_00222_16
+  - first:
+      213: -6692161617098903129
+    second: Pre-comp 3_00222_17
+  - first:
+      213: -3296709175937580039
+    second: Pre-comp 3_00222_18
+  - first:
+      213: -7606068714134535306
+    second: Pre-comp 3_00222_19
+  - first:
+      213: -2958745838294683735
+    second: Pre-comp 3_00222_20
+  - first:
+      213: 8241446602582027940
+    second: Pre-comp 3_00222_21
+  - first:
+      213: -3695997864623020649
+    second: Pre-comp 3_00222_22
+  - first:
+      213: 4255422112926185654
+    second: Pre-comp 3_00222_23
+  - first:
+      213: -3009281201986205179
+    second: Pre-comp 3_00222_24
+  - first:
+      213: 8165736564244959575
+    second: Pre-comp 3_00222_25
+  - first:
+      213: -6014679194377755597
+    second: Pre-comp 3_00222_26
+  - first:
+      213: 191575267391158623
+    second: Pre-comp 3_00222_27
+  - first:
+      213: 7434419132008033722
+    second: Pre-comp 3_00222_28
+  - first:
+      213: 6841604091467336226
+    second: Pre-comp 3_00222_29
+  - first:
+      213: -3733156447421897504
+    second: Pre-comp 3_00222_30
+  - first:
+      213: 5478765005932604174
+    second: Pre-comp 3_00222_31
+  - first:
+      213: -7007283410549592898
+    second: Pre-comp 3_00222_32
+  - first:
+      213: -7012423281868351563
+    second: Pre-comp 3_00222_33
+  - first:
+      213: 6010647171052415824
+    second: Pre-comp 3_00222_34
+  - first:
+      213: 3765454160434719025
+    second: Pre-comp 3_00222_35
+  - first:
+      213: 2375516860756415512
+    second: Pre-comp 3_00222_36
+  - first:
+      213: 1600090463138145676
+    second: Pre-comp 3_00222_37
+  - first:
+      213: 7104827976946935335
+    second: Pre-comp 3_00222_38
+  - first:
+      213: -4041391209958824548
+    second: Pre-comp 3_00222_39
+  - first:
+      213: -6871629837977592825
+    second: Pre-comp 3_00222_40
+  - first:
+      213: -2584512424809027621
+    second: Pre-comp 3_00222_41
+  - first:
+      213: 8369233942021137714
+    second: Pre-comp 3_00222_42
+  - first:
+      213: 164801099654931648
+    second: Pre-comp 3_00222_43
+  - first:
+      213: -4997556483097200923
+    second: Pre-comp 3_00222_44
+  - first:
+      213: -6742429254198400109
+    second: Pre-comp 3_00222_45
+  - first:
+      213: 2422624479737611605
+    second: Pre-comp 3_00222_46
+  - first:
+      213: -3221927781958946340
+    second: Pre-comp 3_00222_47
+  - first:
+      213: -4769111663248250181
+    second: Pre-comp 3_00222_48
+  - first:
+      213: -534821998236268440
+    second: Pre-comp 3_00222_49
+  - first:
+      213: 5617586972175983959
+    second: Pre-comp 3_00222_50
+  - first:
+      213: -8267630336599423922
+    second: Pre-comp 3_00222_51
+  - first:
+      213: 5868274701939492143
+    second: Pre-comp 3_00222_52
+  - first:
+      213: -4994250503527168694
+    second: Pre-comp 3_00222_53
+  - first:
+      213: -1924887498515903829
+    second: Pre-comp 3_00222_54
+  - first:
+      213: -3958329572866803319
+    second: Pre-comp 3_00222_55
+  - first:
+      213: -1237285981239674365
+    second: Pre-comp 3_00222_56
+  - first:
+      213: -6499539056549732350
+    second: Pre-comp 3_00222_57
+  - first:
+      213: 3145216439374406334
+    second: Pre-comp 3_00222_58
+  - first:
+      213: -3265044169574390820
+    second: Pre-comp 3_00222_59
+  - first:
+      213: -5267534900444370843
+    second: Pre-comp 3_00222_60
+  - first:
+      213: 5002771831019460540
+    second: Pre-comp 3_00222_61
+  - first:
+      213: -6777687343359936227
+    second: Pre-comp 3_00222_62
+  - first:
+      213: 3421973664687035916
+    second: Pre-comp 3_00222_63
+  - first:
+      213: -4295963497355039790
+    second: Pre-comp 3_00222_64
+  - first:
+      213: 9199324019378083736
+    second: Pre-comp 3_00222_65
+  - first:
+      213: -1289325293033600638
+    second: Pre-comp 3_00222_66
+  - first:
+      213: -536054331479383155
+    second: Pre-comp 3_00222_67
+  - first:
+      213: -1732955229810294697
+    second: Pre-comp 3_00222_68
+  - first:
+      213: -4480645807704801577
+    second: Pre-comp 3_00222_69
+  - first:
+      213: -2867609221203230925
+    second: Pre-comp 3_00222_70
+  - first:
+      213: -4863098267211428386
+    second: Pre-comp 3_00222_71
+  - first:
+      213: -4132383514757180646
+    second: Pre-comp 3_00222_72
+  - first:
+      213: 330516282961961154
+    second: Pre-comp 3_00222_73
+  - first:
+      213: 5558727282452481533
+    second: Pre-comp 3_00222_74
+  - first:
+      213: -4526091316293493820
+    second: Pre-comp 3_00222_75
+  - first:
+      213: -733299007726338194
+    second: Pre-comp 3_00222_76
+  - first:
+      213: -1232308542491815611
+    second: Pre-comp 3_00222_77
+  - first:
+      213: 4369285526951493859
+    second: Pre-comp 3_00222_78
+  - first:
+      213: -4457832623330531706
+    second: Pre-comp 3_00222_79
+  - first:
+      213: 1852538312317029628
+    second: Pre-comp 3_00222_80
+  - first:
+      213: 3727516830753510150
+    second: Pre-comp 3_00222_81
+  - first:
+      213: 373761995185297405
+    second: Pre-comp 3_00222_82
+  - first:
+      213: 1847911236150697802
+    second: Pre-comp 3_00222_83
+  - first:
+      213: 8959616344449467509
+    second: Pre-comp 3_00222_84
+  - first:
+      213: 5134345720367851192
+    second: Pre-comp 3_00222_85
+  - first:
+      213: 3013269105837478307
+    second: Pre-comp 3_00222_86
+  - first:
+      213: -6274971125526723994
+    second: Pre-comp 3_00222_87
+  - first:
+      213: -6348267700162223616
+    second: Pre-comp 3_00222_88
+  - first:
+      213: 5833902442362550290
+    second: Pre-comp 3_00222_89
+  - first:
+      213: 51954491126533060
+    second: Pre-comp 3_00222_90
+  - first:
+      213: -4925539074218571833
+    second: Pre-comp 3_00222_91
+  - first:
+      213: -9189590728548317071
+    second: Pre-comp 3_00222_92
+  - first:
+      213: 3271082502113869350
+    second: Pre-comp 3_00222_93
+  - first:
+      213: -4777589357242395002
+    second: Pre-comp 3_00222_94
+  - first:
+      213: 9034611845972262298
+    second: Pre-comp 3_00222_95
+  - first:
+      213: -3127603373906602498
+    second: Pre-comp 3_00222_96
+  - first:
+      213: 8460255362595420276
+    second: Pre-comp 3_00222_97
+  - first:
+      213: 5751372483622241549
+    second: Pre-comp 3_00222_98
+  - first:
+      213: 8951159287064678416
+    second: Pre-comp 3_00222_99
+  - first:
+      213: 4759601311623722893
+    second: Pre-comp 3_00222_100
+  - first:
+      213: 2259820093864712102
+    second: Pre-comp 3_00222_101
+  - first:
+      213: 4321582923799559717
+    second: Pre-comp 3_00222_102
+  - first:
+      213: -3475561944032803084
+    second: Pre-comp 3_00222_103
+  - first:
+      213: -1556866014322444977
+    second: Pre-comp 3_00222_104
+  - first:
+      213: 888841157020037571
+    second: Pre-comp 3_00222_105
+  - first:
+      213: 9109377931246804373
+    second: Pre-comp 3_00222_106
+  - first:
+      213: 6408651755063122005
+    second: Pre-comp 3_00222_107
+  - first:
+      213: -5056426260773423662
+    second: Pre-comp 3_00222_108
+  - first:
+      213: 2946931635051887868
+    second: Pre-comp 3_00222_109
+  - first:
+      213: 8822534635823596618
+    second: Pre-comp 3_00222_110
+  - first:
+      213: -4619250878480345788
+    second: Pre-comp 3_00222_111
+  - first:
+      213: 4730222219077128391
+    second: Pre-comp 3_00222_112
+  - first:
+      213: -1167469512640943849
+    second: Pre-comp 3_00222_113
+  - first:
+      213: 6892333050240517942
+    second: Pre-comp 3_00222_114
+  - first:
+      213: 856479246083347458
+    second: Pre-comp 3_00222_115
+  - first:
+      213: -5057396777595415349
+    second: Pre-comp 3_00222_116
+  - first:
+      213: -5950344966258759789
+    second: Pre-comp 3_00222_117
+  - first:
+      213: 1408745969610509095
+    second: Pre-comp 3_00222_118
+  - first:
+      213: -4286326228044817927
+    second: Pre-comp 3_00222_119
+  - first:
+      213: -946862387679583563
+    second: Pre-comp 3_00222_120
+  - first:
+      213: -6019145006147263989
+    second: Pre-comp 3_00222_121
+  - first:
+      213: 352043408527635214
+    second: Pre-comp 3_00222_122
+  - first:
+      213: 6272914922417418481
+    second: Pre-comp 3_00222_123
+  - first:
+      213: -2650626581441910558
+    second: Pre-comp 3_00222_124
+  - first:
+      213: 6164750756209002873
+    second: Pre-comp 3_00222_125
+  - first:
+      213: 2710820822868966484
+    second: Pre-comp 3_00222_126
+  - first:
+      213: -8407493846642160298
+    second: Pre-comp 3_00222_127
+  - first:
+      213: 3156634830481086435
+    second: Pre-comp 3_00222_128
+  - first:
+      213: 236681423101889438
+    second: Pre-comp 3_00222_129
+  - first:
+      213: 3061082021726182678
+    second: Pre-comp 3_00222_130
+  - first:
+      213: -9080948031766252771
+    second: Pre-comp 3_00222_131
+  - first:
+      213: -709287654364015644
+    second: Pre-comp 3_00222_132
+  - first:
+      213: 314983889943323090
+    second: Pre-comp 3_00222_133
+  - first:
+      213: -3431170171859567183
+    second: Pre-comp 3_00222_134
+  - first:
+      213: 2206755789290669668
+    second: Pre-comp 3_00222_135
+  - first:
+      213: 6468727407085601246
+    second: Pre-comp 3_00222_136
+  - first:
+      213: -3277366010314205880
+    second: Pre-comp 3_00222_137
+  - first:
+      213: 5667776999477204986
+    second: Pre-comp 3_00222_138
+  - first:
+      213: 7394970872774564868
+    second: Pre-comp 3_00222_139
+  - first:
+      213: 2966286444076560506
+    second: Pre-comp 3_00222_140
+  - first:
+      213: -8424868721122015910
+    second: Pre-comp 3_00222_141
+  - first:
+      213: -8092378129031900467
+    second: Pre-comp 3_00222_142
+  - first:
+      213: -4616398546804632183
+    second: Pre-comp 3_00222_143
+  - first:
+      213: -1690746738299029021
+    second: Pre-comp 3_00222_144
+  - first:
+      213: 212280934337893026
+    second: Pre-comp 3_00222_145
+  - first:
+      213: 5364474554111991509
+    second: Pre-comp 3_00222_146
+  - first:
+      213: 5477652321089061305
+    second: Pre-comp 3_00222_147
+  - first:
+      213: 6014529701663795198
+    second: Pre-comp 3_00222_148
+  - first:
+      213: -6011015329101970756
+    second: Pre-comp 3_00222_149
+  - first:
+      213: -8527448148466708920
+    second: Pre-comp 3_00222_150
+  - first:
+      213: -2976089372893813596
+    second: Pre-comp 3_00222_151
+  - first:
+      213: 1770012897437191893
+    second: Pre-comp 3_00222_152
+  - first:
+      213: 6169992965785843731
+    second: Pre-comp 3_00222_153
+  - first:
+      213: 4388064677119592791
+    second: Pre-comp 3_00222_154
+  - first:
+      213: 394299661406114604
+    second: Pre-comp 3_00222_155
+  - first:
+      213: -4166553342381366172
+    second: Pre-comp 3_00222_156
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_0
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 853
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c246f614a6b75c60800000000000000
+      internalID: 7806909294946173635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_1
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 810
+        width: 18
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea997fa9d11565fa0800000000000000
+      internalID: -5812369081479226962
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_2
+      rect:
+        serializedVersion: 2
+        x: 102
+        y: 790
+        width: 40
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5193ee7a3fcae0c10800000000000000
+      internalID: 2021743445230369045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_3
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 732
+        width: 23
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0427c7f9be50b220800000000000000
+      internalID: 2499601946009609226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_4
+      rect:
+        serializedVersion: 2
+        x: 222
+        y: 685
+        width: 22
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15607feff39574670800000000000000
+      internalID: 8522878951217366609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_5
+      rect:
+        serializedVersion: 2
+        x: 647
+        y: 688
+        width: 27
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58812a7b9a92bda40800000000000000
+      internalID: 5393950787613366405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_6
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 709
+        width: 25
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da3f4f265e7170d40800000000000000
+      internalID: 5550431339732595629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_7
+      rect:
+        serializedVersion: 2
+        x: 166
+        y: 648
+        width: 35
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 576e5eb5d438b1110800000000000000
+      internalID: 1232723291293476469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_8
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 677
+        width: 49
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09e47d9b5b381f1d0800000000000000
+      internalID: -3318726633865130352
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_9
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 675
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4b6c7f9a856cceb50800000000000000
+      internalID: 6623887236066166452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_10
+      rect:
+        serializedVersion: 2
+        x: 916
+        y: 676
+        width: 28
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0443e45ecae94dfb0800000000000000
+      internalID: -4623896451983985600
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_11
+      rect:
+        serializedVersion: 2
+        x: 315
+        y: 652
+        width: 24
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970418590015083f0800000000000000
+      internalID: -900630862523973511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_12
+      rect:
+        serializedVersion: 2
+        x: 767
+        y: 621
+        width: 33
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 928941ba179a23610800000000000000
+      internalID: 1599527123336599593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_13
+      rect:
+        serializedVersion: 2
+        x: 784
+        y: 655
+        width: 24
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f3d869bae23547360800000000000000
+      internalID: 7166444366965673279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_14
+      rect:
+        serializedVersion: 2
+        x: 100
+        y: 612
+        width: 48
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 046c11318fcf97320800000000000000
+      internalID: 2556352405911488064
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_15
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 580
+        width: 28
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f66b5d27772a8300800000000000000
+      internalID: 255059721715410675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_16
+      rect:
+        serializedVersion: 2
+        x: 865
+        y: 585
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7bb48dd4ab0156820800000000000000
+      internalID: 2910751126520875959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_17
+      rect:
+        serializedVersion: 2
+        x: 94
+        y: 548
+        width: 28
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a1f051477aa023a0800000000000000
+      internalID: -6692161617098903129
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_18
+      rect:
+        serializedVersion: 2
+        x: 174
+        y: 560
+        width: 27
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f34870a87cbf32d0800000000000000
+      internalID: -3296709175937580039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_19
+      rect:
+        serializedVersion: 2
+        x: 419
+        y: 571
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6738ccc9dc0d17690800000000000000
+      internalID: -7606068714134535306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_20
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 551
+        width: 16
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9afa7cf065c60f6d0800000000000000
+      internalID: -2958745838294683735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_21
+      rect:
+        serializedVersion: 2
+        x: 553
+        y: 567
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ae604e15008f5270800000000000000
+      internalID: 8241446602582027940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_22
+      rect:
+        serializedVersion: 2
+        x: 683
+        y: 568
+        width: 30
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 795ea8c368d25bcc0800000000000000
+      internalID: -3695997864623020649
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_23
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 524
+        width: 30
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b8be429ddb4e0b30800000000000000
+      internalID: 4255422112926185654
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_24
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 534
+        width: 43
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50a0a5ec0b2ec36d0800000000000000
+      internalID: -3009281201986205179
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_25
+      rect:
+        serializedVersion: 2
+        x: 705
+        y: 530
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7515d392426825170800000000000000
+      internalID: 8165736564244959575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_26
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 505
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3346e2dc321978ca0800000000000000
+      internalID: -6014679194377755597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_27
+      rect:
+        serializedVersion: 2
+        x: 893
+        y: 499
+        width: 15
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f59b990d0bc98a200800000000000000
+      internalID: 191575267391158623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_28
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 465
+        width: 30
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: abde4b2bfcc5c2760800000000000000
+      internalID: 7434419132008033722
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_29
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 467
+        width: 29
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a05cd3ca242fe50800000000000000
+      internalID: 6841604091467336226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_30
+      rect:
+        serializedVersion: 2
+        x: 305
+        y: 465
+        width: 42
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e4657c7df9213cc0800000000000000
+      internalID: -3733156447421897504
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_31
+      rect:
+        serializedVersion: 2
+        x: 479
+        y: 485
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e0b2472cebb780c40800000000000000
+      internalID: 5478765005932604174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_32
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 476
+        width: 28
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebc24b14dd021ce90800000000000000
+      internalID: -7007283410549592898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_33
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 471
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b7de85bd2edeae90800000000000000
+      internalID: -7012423281868351563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_34
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 473
+        width: 24
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 05b29cc91cb1a6350800000000000000
+      internalID: 6010647171052415824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_35
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 431
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1396ab2db94914430800000000000000
+      internalID: 3765454160434719025
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_36
+      rect:
+        serializedVersion: 2
+        x: 180
+        y: 404
+        width: 40
+        height: 71
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8145653bff787f020800000000000000
+      internalID: 2375516860756415512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_37
+      rect:
+        serializedVersion: 2
+        x: 265
+        y: 434
+        width: 51
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c85e6df6cc9a43610800000000000000
+      internalID: 1600090463138145676
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_38
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 422
+        width: 24
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 726ed2ce66b699260800000000000000
+      internalID: 7104827976946935335
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_39
+      rect:
+        serializedVersion: 2
+        x: 377
+        y: 411
+        width: 53
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c95a4045b181ae7c0800000000000000
+      internalID: -4041391209958824548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_40
+      rect:
+        serializedVersion: 2
+        x: 430
+        y: 448
+        width: 22
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70cde5fd11113a0a0800000000000000
+      internalID: -6871629837977592825
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_41
+      rect:
+        serializedVersion: 2
+        x: 690
+        y: 442
+        width: 43
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bd7aca994a7f12cd0800000000000000
+      internalID: -2584512424809027621
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_42
+      rect:
+        serializedVersion: 2
+        x: 803
+        y: 427
+        width: 17
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 235ef4c9ded752470800000000000000
+      internalID: 8369233942021137714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_43
+      rect:
+        serializedVersion: 2
+        x: 55
+        y: 409
+        width: 44
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4a68b1abd794200800000000000000
+      internalID: 164801099654931648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_44
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 350
+        width: 47
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e67a085bdc15aab0800000000000000
+      internalID: -4997556483097200923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_45
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 418
+        width: 27
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39b6d44f0541e62a0800000000000000
+      internalID: -6742429254198400109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_46
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 417
+        width: 34
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5550de2f024ee9120800000000000000
+      internalID: 2422624479737611605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_47
+      rect:
+        serializedVersion: 2
+        x: 132
+        y: 353
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd1ff58b0c96943d0800000000000000
+      internalID: -3221927781958946340
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_48
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 365
+        width: 15
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bba6ae9c536b0ddb0800000000000000
+      internalID: -4769111663248250181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_49
+      rect:
+        serializedVersion: 2
+        x: 189
+        y: 371
+        width: 34
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8680019e93ee398f0800000000000000
+      internalID: -534821998236268440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_50
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 357
+        width: 24
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7556963869da5fd40800000000000000
+      internalID: 5617586972175983959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_51
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 361
+        width: 24
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e448fbc330a734d80800000000000000
+      internalID: -8267630336599423922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_52
+      rect:
+        serializedVersion: 2
+        x: 407
+        y: 382
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f25c38dffbc407150800000000000000
+      internalID: 5868274701939492143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_53
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 355
+        width: 34
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4582f1b0abd0bab0800000000000000
+      internalID: -4994250503527168694
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_54
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 375
+        width: 76
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: baa8e52c40d6945e0800000000000000
+      internalID: -1924887498515903829
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_55
+      rect:
+        serializedVersion: 2
+        x: 663
+        y: 362
+        width: 42
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 989b951c9303119c0800000000000000
+      internalID: -3958329572866803319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_56
+      rect:
+        serializedVersion: 2
+        x: 796
+        y: 326
+        width: 26
+        height: 60
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30a73aa94f644dee0800000000000000
+      internalID: -1237285981239674365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_57
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 357
+        width: 45
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20063920aaffcc5a0800000000000000
+      internalID: -6499539056549732350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_58
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 379
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb261a200bd06ab20800000000000000
+      internalID: 3145216439374406334
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_59
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 318
+        width: 34
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cd3ee8070ab30b2d0800000000000000
+      internalID: -3265044169574390820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_60
+      rect:
+        serializedVersion: 2
+        x: 212
+        y: 302
+        width: 68
+        height: 54
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5686a09aae4f5e6b0800000000000000
+      internalID: -5267534900444370843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_61
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 347
+        width: 22
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb7de38797a6d6540800000000000000
+      internalID: 5002771831019460540
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_62
+      rect:
+        serializedVersion: 2
+        x: 286
+        y: 349
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d19be5c5541d0f1a0800000000000000
+      internalID: -6777687343359936227
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_63
+      rect:
+        serializedVersion: 2
+        x: 418
+        y: 327
+        width: 47
+        height: 44
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c06996aeaea4d7f20800000000000000
+      internalID: 3421973664687035916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_64
+      rect:
+        serializedVersion: 2
+        x: 441
+        y: 347
+        width: 23
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dbab1cc5fba164c0800000000000000
+      internalID: -4295963497355039790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_65
+      rect:
+        serializedVersion: 2
+        x: 464
+        y: 353
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 897dfbc94709aaf70800000000000000
+      internalID: 9199324019378083736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_66
+      rect:
+        serializedVersion: 2
+        x: 750
+        y: 336
+        width: 20
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2894ec42a756b1ee0800000000000000
+      internalID: -1289325293033600638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_67
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 310
+        width: 13
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d83acd7fc6d8f88f0800000000000000
+      internalID: -536054331479383155
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_68
+      rect:
+        serializedVersion: 2
+        x: 388
+        y: 321
+        width: 40
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750808b666e43f7e0800000000000000
+      internalID: -1732955229810294697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_69
+      rect:
+        serializedVersion: 2
+        x: 435
+        y: 308
+        width: 31
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7de796b906c81d1c0800000000000000
+      internalID: -4480645807704801577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_70
+      rect:
+        serializedVersion: 2
+        x: 487
+        y: 296
+        width: 38
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33ffb874b943438d0800000000000000
+      internalID: -2867609221203230925
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_71
+      rect:
+        serializedVersion: 2
+        x: 566
+        y: 325
+        width: 25
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edd8b0b44edc28cb0800000000000000
+      internalID: -4863098267211428386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_72
+      rect:
+        serializedVersion: 2
+        x: 608
+        y: 295
+        width: 50
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13d73f6613d6a6c0800000000000000
+      internalID: -4132383514757180646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_73
+      rect:
+        serializedVersion: 2
+        x: 682
+        y: 316
+        width: 17
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c02e66eeca369400800000000000000
+      internalID: 330516282961961154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_74
+      rect:
+        serializedVersion: 2
+        x: 940
+        y: 294
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df54ad11301942d40800000000000000
+      internalID: 5558727282452481533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_75
+      rect:
+        serializedVersion: 2
+        x: 54
+        y: 305
+        width: 24
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb98579de71031c0800000000000000
+      internalID: -4526091316293493820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_76
+      rect:
+        serializedVersion: 2
+        x: 314
+        y: 294
+        width: 18
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6f335a007cc2d5f0800000000000000
+      internalID: -733299007726338194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_77
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 233
+        width: 44
+        height: 80
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 541981fd8e5f5eee0800000000000000
+      internalID: -1232308542491815611
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_78
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 290
+        width: 9
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e0033c8902d2ac30800000000000000
+      internalID: 4369285526951493859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_79
+      rect:
+        serializedVersion: 2
+        x: 211
+        y: 272
+        width: 20
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6866c3209d89222c0800000000000000
+      internalID: -4457832623330531706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_80
+      rect:
+        serializedVersion: 2
+        x: 544
+        y: 270
+        width: 21
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfc4576a7c985b910800000000000000
+      internalID: 1852538312317029628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_81
+      rect:
+        serializedVersion: 2
+        x: 606
+        y: 275
+        width: 44
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6035a5feecccab330800000000000000
+      internalID: 3727516830753510150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_82
+      rect:
+        serializedVersion: 2
+        x: 734
+        y: 272
+        width: 36
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df79f89ed8edf2500800000000000000
+      internalID: 373761995185297405
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_83
+      rect:
+        serializedVersion: 2
+        x: 65
+        y: 246
+        width: 27
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4f17378a7915a910800000000000000
+      internalID: 1847911236150697802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_84
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 229
+        width: 17
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 574c1be5893f65c70800000000000000
+      internalID: 8959616344449467509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_85
+      rect:
+        serializedVersion: 2
+        x: 346
+        y: 225
+        width: 96
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8b6a290da3cd04740800000000000000
+      internalID: 5134345720367851192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_86
+      rect:
+        serializedVersion: 2
+        x: 599
+        y: 223
+        width: 33
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a11a1a694841d920800000000000000
+      internalID: 3013269105837478307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_87
+      rect:
+        serializedVersion: 2
+        x: 743
+        y: 256
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 662852fe103dae8a0800000000000000
+      internalID: -6274971125526723994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_88
+      rect:
+        serializedVersion: 2
+        x: 880
+        y: 247
+        width: 16
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 002aeb8492c66e7a0800000000000000
+      internalID: -6348267700162223616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_89
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 260
+        width: 19
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 218bd4bac5f26f050800000000000000
+      internalID: 5833902442362550290
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_90
+      rect:
+        serializedVersion: 2
+        x: 136
+        y: 227
+        width: 29
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cb451c955498b000800000000000000
+      internalID: 51954491126533060
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_91
+      rect:
+        serializedVersion: 2
+        x: 148
+        y: 200
+        width: 15
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c745e10f48f4abb0800000000000000
+      internalID: -4925539074218571833
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_92
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 212
+        width: 23
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 17887a1cbe3087080800000000000000
+      internalID: -9189590728548317071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_93
+      rect:
+        serializedVersion: 2
+        x: 437
+        y: 216
+        width: 25
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62e3e796438356d20800000000000000
+      internalID: 3271082502113869350
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_94
+      rect:
+        serializedVersion: 2
+        x: 748
+        y: 200
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 68651e6dac792bdb0800000000000000
+      internalID: -4777589357242395002
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_95
+      rect:
+        serializedVersion: 2
+        x: 792
+        y: 225
+        width: 49
+        height: 33
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a9d76b24b93616d70800000000000000
+      internalID: 9034611845972262298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_96
+      rect:
+        serializedVersion: 2
+        x: 939
+        y: 223
+        width: 21
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef5dbfb5d458894d0800000000000000
+      internalID: -3127603373906602498
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_97
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 193
+        width: 21
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 478f79c8d6dd86570800000000000000
+      internalID: 8460255362595420276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_98
+      rect:
+        serializedVersion: 2
+        x: 115
+        y: 183
+        width: 27
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0582414dcaf0df40800000000000000
+      internalID: 5751372483622241549
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_99
+      rect:
+        serializedVersion: 2
+        x: 161
+        y: 178
+        width: 30
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 010dd6142f7e83c70800000000000000
+      internalID: 8951159287064678416
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_100
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 197
+        width: 38
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d87b0dbec208d0240800000000000000
+      internalID: 4759601311623722893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_101
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 157
+        width: 82
+        height: 65
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a7981ff66e7c5f10800000000000000
+      internalID: 2259820093864712102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_102
+      rect:
+        serializedVersion: 2
+        x: 392
+        y: 192
+        width: 31
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 52e7770c5c859fb30800000000000000
+      internalID: 4321582923799559717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_103
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 186
+        width: 39
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4f60f0383d254cfc0800000000000000
+      internalID: -3475561944032803084
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_104
+      rect:
+        serializedVersion: 2
+        x: 586
+        y: 151
+        width: 39
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f45be6dcb96e46ae0800000000000000
+      internalID: -1556866014322444977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_105
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 182
+        width: 49
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3c13de1b25cc55c00800000000000000
+      internalID: 888841157020037571
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_106
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 172
+        width: 35
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d9fb407f20b6e70800000000000000
+      internalID: 9109377931246804373
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_107
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 187
+        width: 30
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55898b511da10f850800000000000000
+      internalID: 6408651755063122005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_108
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 162
+        width: 39
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d5b4ad1b17f3d9b0800000000000000
+      internalID: -5056426260773423662
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_109
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 161
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfcf0a465ba95e820800000000000000
+      internalID: 2946931635051887868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_110
+      rect:
+        serializedVersion: 2
+        x: 244
+        y: 120
+        width: 45
+        height: 72
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4488dae180ff6a70800000000000000
+      internalID: 8822534635823596618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_111
+      rect:
+        serializedVersion: 2
+        x: 453
+        y: 145
+        width: 35
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 44594c3cccf15efb0800000000000000
+      internalID: -4619250878480345788
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_112
+      rect:
+        serializedVersion: 2
+        x: 511
+        y: 148
+        width: 51
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7c090c4eb0025a140800000000000000
+      internalID: 4730222219077128391
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_113
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 149
+        width: 37
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71920fce9a05ccfe0800000000000000
+      internalID: -1167469512640943849
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_114
+      rect:
+        serializedVersion: 2
+        x: 417
+        y: 132
+        width: 15
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 637454d546c76af50800000000000000
+      internalID: 6892333050240517942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_115
+      rect:
+        serializedVersion: 2
+        x: 486
+        y: 95
+        width: 27
+        height: 63
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 204da442653d2eb00800000000000000
+      internalID: 856479246083347458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_116
+      rect:
+        serializedVersion: 2
+        x: 782
+        y: 99
+        width: 43
+        height: 57
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc4583f0d6480d9b0800000000000000
+      internalID: -5057396777595415349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_117
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 133
+        width: 26
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 397ec1b87c02c6da0800000000000000
+      internalID: -5950344966258759789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_118
+      rect:
+        serializedVersion: 2
+        x: 881
+        y: 141
+        width: 36
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72bc569defedc8310800000000000000
+      internalID: 1408745969610509095
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_119
+      rect:
+        serializedVersion: 2
+        x: 946
+        y: 104
+        width: 14
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f9d2f96109e384c0800000000000000
+      internalID: -4286326228044817927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_120
+      rect:
+        serializedVersion: 2
+        x: 84
+        y: 94
+        width: 41
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b22e23dca11cd2f0800000000000000
+      internalID: -946862387679583563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_121
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 93
+        width: 19
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02a609f183b77ca0800000000000000
+      internalID: -6019145006147263989
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_122
+      rect:
+        serializedVersion: 2
+        x: 206
+        y: 99
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e03bec66d95b2e400800000000000000
+      internalID: 352043408527635214
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_123
+      rect:
+        serializedVersion: 2
+        x: 268
+        y: 95
+        width: 34
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f0ffe8f2eedd0750800000000000000
+      internalID: 6272914922417418481
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_124
+      rect:
+        serializedVersion: 2
+        x: 335
+        y: 78
+        width: 57
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e862f4fa25173bd0800000000000000
+      internalID: -2650626581441910558
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_125
+      rect:
+        serializedVersion: 2
+        x: 373
+        y: 106
+        width: 38
+        height: 27
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97988a886289d8550800000000000000
+      internalID: 6164750756209002873
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_126
+      rect:
+        serializedVersion: 2
+        x: 426
+        y: 71
+        width: 52
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c36d40d25ce9520800000000000000
+      internalID: 2710820822868966484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_127
+      rect:
+        serializedVersion: 2
+        x: 568
+        y: 100
+        width: 17
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 65d8c9b24e4925b80800000000000000
+      internalID: -8407493846642160298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_128
+      rect:
+        serializedVersion: 2
+        x: 602
+        y: 82
+        width: 27
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7537c57ae9ecb20800000000000000
+      internalID: 3156634830481086435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_129
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 86
+        width: 63
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9b0ce4108cd84300800000000000000
+      internalID: 236681423101889438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_130
+      rect:
+        serializedVersion: 2
+        x: 833
+        y: 85
+        width: 22
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61dd25561e52b7a20800000000000000
+      internalID: 3061082021726182678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_131
+      rect:
+        serializedVersion: 2
+        x: 895
+        y: 84
+        width: 22
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d133ac6c0edf9f180800000000000000
+      internalID: -9080948031766252771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_132
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 63
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e31016e2aa1826f0800000000000000
+      internalID: -709287654364015644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_133
+      rect:
+        serializedVersion: 2
+        x: 203
+        y: 59
+        width: 29
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d1ea06dd2c0f5400800000000000000
+      internalID: 314983889943323090
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_134
+      rect:
+        serializedVersion: 2
+        x: 307
+        y: 64
+        width: 17
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bdf46668e80260d0800000000000000
+      internalID: -3431170171859567183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_135
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 0
+        width: 45
+        height: 79
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46605bec2b8ff9e10800000000000000
+      internalID: 2206755789290669668
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_136
+      rect:
+        serializedVersion: 2
+        x: 706
+        y: 53
+        width: 18
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed1cb20dd4985c950800000000000000
+      internalID: 6468727407085601246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_137
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 54
+        width: 33
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84558445af47482d0800000000000000
+      internalID: -3277366010314205880
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_138
+      rect:
+        serializedVersion: 2
+        x: 809
+        y: 76
+        width: 19
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af7d7ffd62df7ae40800000000000000
+      internalID: 5667776999477204986
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_139
+      rect:
+        serializedVersion: 2
+        x: 57
+        y: 44
+        width: 51
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40c961c14d630a660800000000000000
+      internalID: 7394970872774564868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_140
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 24
+        width: 18
+        height: 22
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a707d390ecd5a2920800000000000000
+      internalID: 2966286444076560506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_141
+      rect:
+        serializedVersion: 2
+        x: 79
+        y: 5
+        width: 25
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a550936f88ad41b80800000000000000
+      internalID: -8424868721122015910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_142
+      rect:
+        serializedVersion: 2
+        x: 221
+        y: 30
+        width: 49
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dc2d9e687f812bf80800000000000000
+      internalID: -8092378129031900467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_143
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 13
+        width: 75
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 985941cfaf14fefb0800000000000000
+      internalID: -4616398546804632183
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_144
+      rect:
+        serializedVersion: 2
+        x: 476
+        y: 0
+        width: 19
+        height: 56
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e9398aacc24988e0800000000000000
+      internalID: -1690746738299029021
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_145
+      rect:
+        serializedVersion: 2
+        x: 751
+        y: 29
+        width: 35
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2a25cc3926c22f200800000000000000
+      internalID: 212280934337893026
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_146
+      rect:
+        serializedVersion: 2
+        x: 799
+        y: 38
+        width: 35
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de977c4f21727a40800000000000000
+      internalID: 5364474554111991509
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_147
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 35
+        width: 49
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b18b91a3c7840c40800000000000000
+      internalID: 5477652321089061305
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_148
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 5
+        width: 15
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef7e4b6b5e6e77350800000000000000
+      internalID: 6014529701663795198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_149
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 0
+        width: 42
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb20379e765949ca0800000000000000
+      internalID: -6011015329101970756
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_150
+      rect:
+        serializedVersion: 2
+        x: 249
+        y: 0
+        width: 79
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 84e441ed61b68a980800000000000000
+      internalID: -8527448148466708920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_151
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 15
+        width: 24
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4a469dcbb7ec2b6d0800000000000000
+      internalID: -2976089372893813596
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_152
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 0
+        width: 31
+        height: 42
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5de8a9f2a59509810800000000000000
+      internalID: 1770012897437191893
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_153
+      rect:
+        serializedVersion: 2
+        x: 578
+        y: 0
+        width: 42
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 318f25099e730a550800000000000000
+      internalID: 6169992965785843731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_154
+      rect:
+        serializedVersion: 2
+        x: 830
+        y: 17
+        width: 47
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 759072b239985ec30800000000000000
+      internalID: 4388064677119592791
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_155
+      rect:
+        serializedVersion: 2
+        x: 350
+        y: 0
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c231b25f375d87500800000000000000
+      internalID: 394299661406114604
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Pre-comp 3_00222_156
+      rect:
+        serializedVersion: 2
+        x: 817
+        y: 0
+        width: 17
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46464a97fcd6d26c0800000000000000
+      internalID: -4166553342381366172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Pre-comp 3_00222_0: 7806909294946173635
+      Pre-comp 3_00222_1: -5812369081479226962
+      Pre-comp 3_00222_10: -4623896451983985600
+      Pre-comp 3_00222_100: 4759601311623722893
+      Pre-comp 3_00222_101: 2259820093864712102
+      Pre-comp 3_00222_102: 4321582923799559717
+      Pre-comp 3_00222_103: -3475561944032803084
+      Pre-comp 3_00222_104: -1556866014322444977
+      Pre-comp 3_00222_105: 888841157020037571
+      Pre-comp 3_00222_106: 9109377931246804373
+      Pre-comp 3_00222_107: 6408651755063122005
+      Pre-comp 3_00222_108: -5056426260773423662
+      Pre-comp 3_00222_109: 2946931635051887868
+      Pre-comp 3_00222_11: -900630862523973511
+      Pre-comp 3_00222_110: 8822534635823596618
+      Pre-comp 3_00222_111: -4619250878480345788
+      Pre-comp 3_00222_112: 4730222219077128391
+      Pre-comp 3_00222_113: -1167469512640943849
+      Pre-comp 3_00222_114: 6892333050240517942
+      Pre-comp 3_00222_115: 856479246083347458
+      Pre-comp 3_00222_116: -5057396777595415349
+      Pre-comp 3_00222_117: -5950344966258759789
+      Pre-comp 3_00222_118: 1408745969610509095
+      Pre-comp 3_00222_119: -4286326228044817927
+      Pre-comp 3_00222_12: 1599527123336599593
+      Pre-comp 3_00222_120: -946862387679583563
+      Pre-comp 3_00222_121: -6019145006147263989
+      Pre-comp 3_00222_122: 352043408527635214
+      Pre-comp 3_00222_123: 6272914922417418481
+      Pre-comp 3_00222_124: -2650626581441910558
+      Pre-comp 3_00222_125: 6164750756209002873
+      Pre-comp 3_00222_126: 2710820822868966484
+      Pre-comp 3_00222_127: -8407493846642160298
+      Pre-comp 3_00222_128: 3156634830481086435
+      Pre-comp 3_00222_129: 236681423101889438
+      Pre-comp 3_00222_13: 7166444366965673279
+      Pre-comp 3_00222_130: 3061082021726182678
+      Pre-comp 3_00222_131: -9080948031766252771
+      Pre-comp 3_00222_132: -709287654364015644
+      Pre-comp 3_00222_133: 314983889943323090
+      Pre-comp 3_00222_134: -3431170171859567183
+      Pre-comp 3_00222_135: 2206755789290669668
+      Pre-comp 3_00222_136: 6468727407085601246
+      Pre-comp 3_00222_137: -3277366010314205880
+      Pre-comp 3_00222_138: 5667776999477204986
+      Pre-comp 3_00222_139: 7394970872774564868
+      Pre-comp 3_00222_14: 2556352405911488064
+      Pre-comp 3_00222_140: 2966286444076560506
+      Pre-comp 3_00222_141: -8424868721122015910
+      Pre-comp 3_00222_142: -8092378129031900467
+      Pre-comp 3_00222_143: -4616398546804632183
+      Pre-comp 3_00222_144: -1690746738299029021
+      Pre-comp 3_00222_145: 212280934337893026
+      Pre-comp 3_00222_146: 5364474554111991509
+      Pre-comp 3_00222_147: 5477652321089061305
+      Pre-comp 3_00222_148: 6014529701663795198
+      Pre-comp 3_00222_149: -6011015329101970756
+      Pre-comp 3_00222_15: 255059721715410675
+      Pre-comp 3_00222_150: -8527448148466708920
+      Pre-comp 3_00222_151: -2976089372893813596
+      Pre-comp 3_00222_152: 1770012897437191893
+      Pre-comp 3_00222_153: 6169992965785843731
+      Pre-comp 3_00222_154: 4388064677119592791
+      Pre-comp 3_00222_155: 394299661406114604
+      Pre-comp 3_00222_156: -4166553342381366172
+      Pre-comp 3_00222_16: 2910751126520875959
+      Pre-comp 3_00222_17: -6692161617098903129
+      Pre-comp 3_00222_18: -3296709175937580039
+      Pre-comp 3_00222_19: -7606068714134535306
+      Pre-comp 3_00222_2: 2021743445230369045
+      Pre-comp 3_00222_20: -2958745838294683735
+      Pre-comp 3_00222_21: 8241446602582027940
+      Pre-comp 3_00222_22: -3695997864623020649
+      Pre-comp 3_00222_23: 4255422112926185654
+      Pre-comp 3_00222_24: -3009281201986205179
+      Pre-comp 3_00222_25: 8165736564244959575
+      Pre-comp 3_00222_26: -6014679194377755597
+      Pre-comp 3_00222_27: 191575267391158623
+      Pre-comp 3_00222_28: 7434419132008033722
+      Pre-comp 3_00222_29: 6841604091467336226
+      Pre-comp 3_00222_3: 2499601946009609226
+      Pre-comp 3_00222_30: -3733156447421897504
+      Pre-comp 3_00222_31: 5478765005932604174
+      Pre-comp 3_00222_32: -7007283410549592898
+      Pre-comp 3_00222_33: -7012423281868351563
+      Pre-comp 3_00222_34: 6010647171052415824
+      Pre-comp 3_00222_35: 3765454160434719025
+      Pre-comp 3_00222_36: 2375516860756415512
+      Pre-comp 3_00222_37: 1600090463138145676
+      Pre-comp 3_00222_38: 7104827976946935335
+      Pre-comp 3_00222_39: -4041391209958824548
+      Pre-comp 3_00222_4: 8522878951217366609
+      Pre-comp 3_00222_40: -6871629837977592825
+      Pre-comp 3_00222_41: -2584512424809027621
+      Pre-comp 3_00222_42: 8369233942021137714
+      Pre-comp 3_00222_43: 164801099654931648
+      Pre-comp 3_00222_44: -4997556483097200923
+      Pre-comp 3_00222_45: -6742429254198400109
+      Pre-comp 3_00222_46: 2422624479737611605
+      Pre-comp 3_00222_47: -3221927781958946340
+      Pre-comp 3_00222_48: -4769111663248250181
+      Pre-comp 3_00222_49: -534821998236268440
+      Pre-comp 3_00222_5: 5393950787613366405
+      Pre-comp 3_00222_50: 5617586972175983959
+      Pre-comp 3_00222_51: -8267630336599423922
+      Pre-comp 3_00222_52: 5868274701939492143
+      Pre-comp 3_00222_53: -4994250503527168694
+      Pre-comp 3_00222_54: -1924887498515903829
+      Pre-comp 3_00222_55: -3958329572866803319
+      Pre-comp 3_00222_56: -1237285981239674365
+      Pre-comp 3_00222_57: -6499539056549732350
+      Pre-comp 3_00222_58: 3145216439374406334
+      Pre-comp 3_00222_59: -3265044169574390820
+      Pre-comp 3_00222_6: 5550431339732595629
+      Pre-comp 3_00222_60: -5267534900444370843
+      Pre-comp 3_00222_61: 5002771831019460540
+      Pre-comp 3_00222_62: -6777687343359936227
+      Pre-comp 3_00222_63: 3421973664687035916
+      Pre-comp 3_00222_64: -4295963497355039790
+      Pre-comp 3_00222_65: 9199324019378083736
+      Pre-comp 3_00222_66: -1289325293033600638
+      Pre-comp 3_00222_67: -536054331479383155
+      Pre-comp 3_00222_68: -1732955229810294697
+      Pre-comp 3_00222_69: -4480645807704801577
+      Pre-comp 3_00222_7: 1232723291293476469
+      Pre-comp 3_00222_70: -2867609221203230925
+      Pre-comp 3_00222_71: -4863098267211428386
+      Pre-comp 3_00222_72: -4132383514757180646
+      Pre-comp 3_00222_73: 330516282961961154
+      Pre-comp 3_00222_74: 5558727282452481533
+      Pre-comp 3_00222_75: -4526091316293493820
+      Pre-comp 3_00222_76: -733299007726338194
+      Pre-comp 3_00222_77: -1232308542491815611
+      Pre-comp 3_00222_78: 4369285526951493859
+      Pre-comp 3_00222_79: -4457832623330531706
+      Pre-comp 3_00222_8: -3318726633865130352
+      Pre-comp 3_00222_80: 1852538312317029628
+      Pre-comp 3_00222_81: 3727516830753510150
+      Pre-comp 3_00222_82: 373761995185297405
+      Pre-comp 3_00222_83: 1847911236150697802
+      Pre-comp 3_00222_84: 8959616344449467509
+      Pre-comp 3_00222_85: 5134345720367851192
+      Pre-comp 3_00222_86: 3013269105837478307
+      Pre-comp 3_00222_87: -6274971125526723994
+      Pre-comp 3_00222_88: -6348267700162223616
+      Pre-comp 3_00222_89: 5833902442362550290
+      Pre-comp 3_00222_9: 6623887236066166452
+      Pre-comp 3_00222_90: 51954491126533060
+      Pre-comp 3_00222_91: -4925539074218571833
+      Pre-comp 3_00222_92: -9189590728548317071
+      Pre-comp 3_00222_93: 3271082502113869350
+      Pre-comp 3_00222_94: -4777589357242395002
+      Pre-comp 3_00222_95: 9034611845972262298
+      Pre-comp 3_00222_96: -3127603373906602498
+      Pre-comp 3_00222_97: 8460255362595420276
+      Pre-comp 3_00222_98: 5751372483622241549
+      Pre-comp 3_00222_99: 8951159287064678416
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

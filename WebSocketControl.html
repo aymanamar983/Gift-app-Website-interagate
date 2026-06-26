@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Start Unity Game</title>
+  <style>
+    body { text-align: center; margin-top: 100px; font-family: Arial; }
+    button { font-size: 24px; padding: 20px 40px; }
+  </style>
+</head>
+<body>
+  <h1>Control Unity Game</h1>
+  <button onclick="startGame()">Start Game</button>
+
+  <script>
+    let socket = new WebSocket("ws://YOUR_PC_IP_ADDRESS:8080");
+
+    socket.onopen = function() {
+      console.log("Connected to Unity Server!");
+    };
+
+    socket.onerror = function(error) {
+      console.error("WebSocket Error:", error);
+      alert("Connection error. Make sure you are on the same WiFi network.");
+    };
+
+    function startGame() {
+      socket.send("start");
+      alert("Game Start Signal Sent!");
+    }
+  </script>
+</body>
+</html>
